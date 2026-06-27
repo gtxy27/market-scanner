@@ -1,0 +1,6 @@
+# Generated data / artifacts — never commit these
+*.db
+*.json
+__pycache__/
+*.pyc
+.venv/
